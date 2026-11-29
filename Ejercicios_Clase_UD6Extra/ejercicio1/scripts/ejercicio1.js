@@ -1,7 +1,9 @@
 import {setCookie, getCookie} from "../../cookies.js"
 
+// Referencia del boton
 let boton = document.getElementById("boton");
 
+// Actualizo el color de la pagina dependiendo de la cookie "tema"
 let cookieTema = getCookie("tema");
 switch (cookieTema) {
     case "claro":
@@ -20,6 +22,7 @@ switch (cookieTema) {
         break;
 }
 
+// Actualizo el tamaño de la fuente dependiendo de la cookie "tamanio"
 let cookieTamanio = getCookie("tamanio");
 switch (cookieTamanio) {
     case "pequenio":
@@ -36,7 +39,7 @@ switch (cookieTamanio) {
         break;
 }
 
-
+// Evento del boton que actualiza las cookies dependiendo del valor de los radios y actualiza la página
 boton.addEventListener("click", (event) => {
     event.preventDefault();
     if(document.getElementById("claro").checked) {
@@ -50,9 +53,11 @@ boton.addEventListener("click", (event) => {
     if(document.getElementById("pequenio").checked) {
         setCookie("tamanio", "pequenio", 1);
     }
+
     if(document.getElementById("mediano").checked) {
         setCookie("tamanio", "mediano", 1);
     }
+    
     if(document.getElementById("grande").checked) {
         setCookie("tamanio", "grande", 1);
     }

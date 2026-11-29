@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required>
+
+        <label for="apellido">Apellido</label>
+        <input type="text" id="apellido" required>
+
+        <label for="estado">Estado</label>
+        <select id="estado" required>
+            <option value="">Selecciona...</option>
+            <option value="disponible">Disponible</option>
+            <option value="ocupado">Ocupado</option>
+            <option value="ausente">Ausente</option>
+            <option value="nomolestar">No molestar</option>
+        </select>
+
+        <button type="button" id="guardar">Guardar</button>
+    </form>
+    <script src="scripts/ejercicio4.js" defer></script>
+</body>
+</html>
