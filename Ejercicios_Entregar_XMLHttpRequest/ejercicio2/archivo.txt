@@ -1,0 +1,3 @@
+Holaaaaaaaa
+Esto es una prueba
+Para comprobar en onLoad de xmlhttprequest
