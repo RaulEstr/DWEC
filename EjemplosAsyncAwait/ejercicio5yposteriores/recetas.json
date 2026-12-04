@@ -1,0 +1,209 @@
+{
+  "recetas": [
+    {
+      "id": "1",
+      "nombre": "Tortilla de patata",
+      "tipo": "Espanola",
+      "ingredientes": [
+        "Patatas",
+        "Cebolla",
+        "Huevos",
+        "Sal",
+        "Aceite"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": "2",
+      "nombre": "Huevo a la plancha",
+      "tipo": "General",
+      "ingredientes": [
+        "Huevo",
+        "Sal",
+        "Aceite"
+      ],
+      "dificultad": "baja"
+    },
+    {
+      "nombre": "XXXX",
+      "tipo": "XXX",
+      "ingredientes": [
+        "XXX",
+        "ColaCao",
+        "Leche"
+      ],
+      "dificultad": "alta",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "XXX"
+    },
+    {
+      "id": 5,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 6,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 7,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 8,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 9,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 10,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 11,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 12,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "id": 13,
+      "nombre": "Pollo guisado",
+      "tipo": "Generica",
+      "ingredientes": [
+        "Pollo",
+        "Ajo",
+        "Cebolla",
+        "Patatas",
+        "Caldo",
+        "Sal",
+        "Aceite",
+        "Cayena"
+      ],
+      "dificultad": "media"
+    },
+    {
+      "nombre": "ColaCao",
+      "tipo": "Espanola",
+      "ingredientes": [
+        "ColaCao",
+        "Leche"
+      ],
+      "dificultad": "baja",
+      "id": 14
+    }
+  ]
+}
