@@ -1,0 +1,3 @@
+No os subo el ejercicio 2 con then, porque la gestión de promesas múltiples no la hemos visto.
+(Se usa un método que es promise.all, por si buscáis información sobre ello).
+Lo veremos después del examen, pero en general, es más fácil gestionarlo con async/await

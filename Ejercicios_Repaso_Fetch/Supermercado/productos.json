@@ -1,0 +1,60 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Manzana",
+      "precio": 2.75,
+      "foto": "img/manzana.jpg"
+    },
+    {
+      "id": "2",
+      "nombre": "Pan",
+      "precio": 1.2,
+      "foto": "img/pan.jpg"
+    },
+    {
+      "id": "3",
+      "nombre": "Leche",
+      "precio": 1.15,
+      "foto": "img/leche.jpg"
+    },
+    {
+      "id": "5",
+      "nombre": "Maíz",
+      "precio": 0.7,
+      "foto": "img/maiz.jpg"
+    },
+    {
+      "id": "6",
+      "nombre": "Huevos",
+      "precio": 3.25,
+      "foto": "img/huevos.jpg"
+    },
+    {
+      "id": "7",
+      "nombre": "Naranja",
+      "precio": 3.12,
+      "foto": "img/naranja.jpg"
+    },
+    {
+      "id": "8",
+      "nombre": "Plátano",
+      "precio": 2.8,
+      "foto": "img/platano.jpg"
+    },
+    {
+      "id": "9",
+      "nombre": "Pollo",
+      "precio": 7.14,
+      "foto": "img/pollo.jpg"
+    },
+    {
+      "id": "10",
+      "nombre": "Yogur",
+      "precio": 1.2,
+      "foto": "img/yogur.jpg"
+    }
+  ],
+  "carrito": [
+  ]
+}

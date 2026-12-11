@@ -1,0 +1,47 @@
+{
+  "libros": [
+    {
+      "id": "1",
+      "titulo": "JavaScript desde cero",
+      "autor": "Ana López",
+      "categoria": "Programación",
+      "paginas": 320,
+      "disponible": false
+    },
+    {
+      "id": "2",
+      "titulo": "CSS moderno",
+      "autor": "Marcos García",
+      "categoria": "Diseño",
+      "paginas": 210,
+      "disponible": true
+    },
+    {
+      "id": "3",
+      "titulo": "Introducción a Redes",
+      "autor": "Lucía Pérez",
+      "categoria": "Sistemas",
+      "paginas": 280,
+      "disponible": true
+    },
+    {
+      "id": "4",
+      "titulo": "Patrones de Arquitectura Web",
+      "autor": "Carlos Díaz",
+      "categoria": "Programación",
+      "paginas": 410,
+      "disponible": false
+    },
+    {
+      "id": "5",
+      "titulo": "UX para Desarrolladores",
+      "autor": "Sara Martín",
+      "categoria": "Diseño",
+      "paginas": 190,
+      "disponible": true
+    }
+  ],
+  "prestamos": [
+
+  ]
+}

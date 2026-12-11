@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compra</title>
+    <style>
+      .producto { display: flex; align-items: center; margin-bottom: 10px; }
+      .producto img { width: 50px; height: 50px; margin-right: 10px; }
+      .producto button { margin-left: 10px; }
+      #carrito-btn { margin-top: 20px; }
+      .oculto {
+        display:none;
+      }
+      .visible{
+        display:block;
+      }
+    </style>
+</head>
+<body>
+  <h1>Carrito de Compra</h1>
+  <button id="vaciar" class="oculto">Vaciar carrito</button>
+  <div id="carrito"></div>
+  <!-- <script src="carrito.js"></script> -->
+  <script src="carrito_async.js"></script>
+</body>
+</html>

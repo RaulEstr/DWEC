@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+  <title>Biblioteca Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; display: flex; gap: 20px; }
+    main { flex: 3; }
+    aside { flex: 1; border: 1px solid #ccc; padding: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+    th { background-color: #f0f0f0; }
+    .no-disponible { color: #999; }
+    .mensaje { margin-top: 10px; color: red; min-height: 1.2em; }
+    .btn { cursor: pointer; padding: 4px 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Biblioteca Interactiva</h1>
+
+    <section id="filtros">
+      <label>
+        Buscar:
+        <input type="text" id="buscador" placeholder="Título o autor">
+      </label>
+      <label>
+        Categoría:
+        <select id="categoria">
+          <option value="todas">Todas</option>
+          <option value="Programación">Programación</option>
+          <option value="Diseño">Diseño</option>
+          <option value="Sistemas">Sistemas</option>
+        </select>
+      </label>
+      <button id="btn-aplicar-filtros" class="btn">Aplicar filtros</button>
+    </section>
+
+    <section id="catalogo">
+      <h2>Catálogo de libros</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Categoría</th>
+            <th>Páginas</th>
+            <th>Disponible</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-libros">
+        </tbody>
+      </table>
+      <div id="mensaje" class="mensaje"></div>
+    </section>
+  </main>
+
+  <aside>
+    <h2>Préstamos seleccionados</h2>
+    <ul id="lista-prestamos">
+    </ul>
+    <p>Total de libros: <span id="total-prestamos">0</span></p>
+    <button id="btn-confirmar" class="btn">Confirmar préstamos</button>
+    <button id="btn-vaciar" class="btn">Vaciar préstamos</button>
+  </aside>
+
+  <script src="app-then.js"></script>
+  <!-- <script src="app-async.js"></script>v -->
+</body>
+</html>

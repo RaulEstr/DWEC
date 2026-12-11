@@ -1,0 +1,192 @@
+{
+  "info": {
+    "count": 826,
+    "pages": 42,
+    "next": "https://rickandmortyapi.com/api/character?page=2",
+    "prev": null
+  },
+  "results": [
+    {
+      "id": 1,
+      "name": "Rick Sanchez",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/1.jpeg"
+    },
+    {
+      "id": 2,
+      "name": "Morty Smith",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/2.jpeg",
+      "created": "2017-11-04T18:50:21.651Z"
+    },
+    {
+      "id": 3,
+      "name": "Summer Smith",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Femenino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg",
+      "created": "2017-11-04T19:09:56.428Z"
+    },
+    {
+      "id": 4,
+      "name": "Beth Smith",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Femenino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/4.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "Jerry Smith",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/5.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "Abadango Cluster Princess",
+      "status": "Vivo/a",
+      "species": "Alien",
+      "type": "",
+      "gender": "Femenino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/6.jpeg"
+    },
+    {
+      "id": 7,
+      "name": "Abradolf Lincler",
+      "status": "desconocido",
+      "species": "Human",
+      "type": "Genetic experiment",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/7.jpeg"
+    },
+    {
+      "id": 8,
+      "name": "Adjudicator Rick",
+      "status": "Muerto/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/8.jpeg"
+    },
+    {
+      "id": 9,
+      "name": "Agency Director",
+      "status": "Muerto/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/9.jpeg"
+    },
+    {
+      "id": 10,
+      "name": "Alan Rails",
+      "status": "Muerto/a",
+      "species": "Human",
+      "type": "Superhuman (Ghost trains summoner)",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/10.jpeg"
+    },
+    {
+      "id": 11,
+      "name": "Albert Einstein",
+      "status": "Muerto/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/11.jpeg"
+    },
+    {
+      "id": 12,
+      "name": "Alexander",
+      "status": "Muerto/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/12.jpeg"
+    },
+    {
+      "id": 13,
+      "name": "Alien Googah",
+      "status": "desconocido",
+      "species": "Alien",
+      "type": "",
+      "gender": "unknown",
+      "image": "https://rickandmortyapi.com/api/character/avatar/13.jpeg"
+    },
+    {
+      "id": 14,
+      "name": "Alien Morty",
+      "status": "desconocido",
+      "species": "Alien",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/14.jpeg"
+    },
+    {
+      "id": 15,
+      "name": "Alien Rick",
+      "status": "desconocido",
+      "species": "Alien",
+      "type": "",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/15.jpeg"
+    },
+    {
+      "id": 16,
+      "name": "Amish Cyborg",
+      "status": "Muerto/a",
+      "species": "Alien",
+      "type": "Parasite",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/16.jpeg"
+    },
+    {
+      "id": 17,
+      "name": "Annie",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "",
+      "gender": "Femenino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/17.jpeg"
+    },
+    {
+      "id": 18,
+      "name": "Antenna Morty",
+      "status": "Vivo/a",
+      "species": "Human",
+      "type": "Human with antennae",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/18.jpeg"
+    },
+    {
+      "id": 19,
+      "name": "Antenna Rick",
+      "status": "desconocido",
+      "species": "Human",
+      "type": "Human with antennae",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/19.jpeg"
+    },
+    {
+      "id": 20,
+      "name": "Ants in my Eyes Johnson",
+      "status": "desconocido",
+      "species": "Human",
+      "type": "Human with ants in his eyes",
+      "gender": "Masculino",
+      "image": "https://rickandmortyapi.com/api/character/avatar/20.jpeg"
+    }
+  ]
+}
